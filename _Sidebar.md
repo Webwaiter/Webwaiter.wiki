@@ -1,6 +1,6 @@
 * [HOME](HOME)
 * WEBSERV WIKI
-    * [Allowed Function](Allowed-Funtions)
+    * [Allowed Functions](Allowed-Functions)
     * [Message](Message)
     * [Method](Method)
     * [Status Code](Status-Code)
